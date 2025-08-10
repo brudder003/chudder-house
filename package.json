@@ -1,0 +1,43 @@
+{
+  "name": "housing-decision-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "vitest run",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev -n init",
+    "db:studio": "prisma studio",
+    "netlify:dev": "netlify dev --port 8888"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.6.0",
+    "@astrojs/netlify": "^5.4.0",
+    "@astrojs/react": "^3.6.0",
+    "@astrojs/tailwind": "^5.1.0",
+    "nanoid": "^5.0.7",
+    "@prisma/client": "^5.15.0",
+    "astro": "^4.10.0",
+    "chart.js": "^4.4.3",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.33.1",
+    "@types/node": "^20.14.9",
+    "@types/react": "^18.3.3",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.39",
+    "prisma": "^5.15.0",
+    "tailwindcss": "^3.4.7",
+    "typescript": "^5.5.3",
+    "vitest": "^2.0.5"
+  }
+}
+
+

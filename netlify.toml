@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[dev]
+  command = "npm run dev"
+  port = 3000
+  functionsPort = 9999
+
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["@prisma/client"]
+
+[functions."save-scenario"]
+  included_files = ["prisma/**", "node_modules/.prisma/**"]
+
+[functions."get-scenario"]
+  included_files = ["prisma/**", "node_modules/.prisma/**"]
+
+
